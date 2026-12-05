@@ -1,0 +1,16 @@
+{
+ "language": "Spanish",
+ "native": "English",
+ "level": "C1",
+ "variety": "Peninsular Spanish (Spain)",
+ "style_notes": "Prefer contexts from work, news, social life and everyday problems; vary subjects and tenses across items.",
+ "default_deck": "spanish vocab I",
+ "scan_decks": ["spanish vocab I", "C1 vocabulario", "Conectores", "Nov 12"],
+ "cards": ["read", "prod"],
+ "labels": {"situation": "Situación", "synonyms": "Sin.:", "not_confuse": "No confundir con", "words": "palabras"},
+ "articles": ["el", "la", "los", "las", "un", "una", "el/la"],
+ "backend": "auto",
+ "model": null,
+ "batch_size": 12,
+ "workers": 3
+}

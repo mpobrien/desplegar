@@ -1,0 +1,427 @@
+{
+ "min_days": 21,
+ "items": [
+  {
+   "key": "adjuntar",
+   "kind": "productive",
+   "card_id": "UtIHfb8c",
+   "level": "m1",
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "*Situación:* Emailing HR: your CV is attached to this message.\n\nLe ____ mi currículum en este correo.\n---\nLe **adjunto** mi currículum en este correo.\n\n*adjuntar algo (a un correo, a una solicitud)*\n\n≠ **acompañar**: ir o estar con alguien\n---\nI'm **attaching** my CV to this email.",
+    "*Situación:* A form's instructions: include a copy of your ID with the application.\n\nEs obligatorio ____ una fotocopia del DNI a la solicitud.\n---\nEs obligatorio **adjuntar** una fotocopia del DNI a la solicitud.\n\n*adjuntar algo (a un correo, a una solicitud)*\n\n≠ **acompañar**: ir o estar con alguien\n---\nYou must **attach** a photocopy of your ID to the application.",
+    "*Situación:* You forgot the file and are apologizing.\n\nPerdona, se me olvidó ____ el archivo; te lo reenvío.\n---\nPerdona, se me olvidó **adjuntar** el archivo; te lo reenvío.\n\n*adjuntar algo (a un correo, a una solicitud)*\n\n≠ **acompañar**: ir o estar con alguien\n---\nSorry, I forgot to **attach** the file; I'll resend it.",
+    "*Situación:* Pointing a colleague to the invoice you sent along yesterday.\n\nRevisa la factura que te ____ ayer.\n---\nRevisa la factura que te **adjunté** ayer.\n\n*adjuntar algo (a un correo, a una solicitud)*\n\n≠ **acompañar**: ir o estar con alguien\n---\nCheck the invoice I **attached** yesterday."
+   ]
+  },
+  {
+   "key": "acompañar",
+   "kind": "productive",
+   "card_id": "5DRJCq3a",
+   "level": "m1",
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "*Situación:* It's late; you offer to walk a friend home.\n\nEs tarde; si quieres, te ____ a casa.\n---\nEs tarde; si quieres, te **acompaño** a casa.\n\n*acompañar a alguien (a un lugar) · acompañar algo con/de algo*\n\n≠ **adjuntar**: añadir un archivo o documento\n---\nIt's late; if you like, I'll **walk** you home.",
+    "*Situación:* A waiter asks what side dish you want with the steak.\n\n¿Con qué quiere ____ el filete? ¿Patatas o ensalada?\n---\n¿Con qué quiere **acompañar** el filete? ¿Patatas o ensalada?\n\n*acompañar a alguien (a un lugar) · acompañar algo con/de algo*\n\n≠ **adjuntar**: añadir un archivo o documento\n---\nWhat would you like **with** the steak? Fries or salad?",
+    "*Situación:* Offering condolences (set phrase).\n\nTe ____ en el sentimiento.\n---\nTe **acompaño** en el sentimiento.\n\n*acompañar a alguien (a un lugar) · acompañar algo con/de algo*\n\n≠ **adjuntar**: añadir un archivo o documento\n---\nI'm so sorry for your loss. (lit. I **accompany** you in your grief)",
+    "*Situación:* A guitarist played behind the singer all night.\n\nUn guitarrista la ____ durante todo el concierto.\n---\nUn guitarrista la **acompañó** durante todo el concierto.\n\n*acompañar a alguien (a un lugar) · acompañar algo con/de algo*\n\n≠ **adjuntar**: añadir un archivo o documento\n---\nA guitarist **accompanied** her throughout the concert."
+   ]
+  },
+  {
+   "key": "acordar",
+   "kind": "productive",
+   "card_id": "QCkFHGUR",
+   "level": "m1",
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "*Situación:* Two friends quickly settle on a meeting point.\n\n____ vernos en la puerta del cine a las ocho.\n---\n**Acordamos** vernos en la puerta del cine a las ocho.\n\n*acordar + infinitivo · acordar algo (ojo: acordarse de = recordar)*\n\n≠ **consensuar**: acuerdo aceptado por todos tras negociar\n---\nWe **agreed** to meet at the cinema entrance at eight.",
+    "*Situación:* Buyer and seller shake hands on a price in five minutes.\n\nComprador y vendedor ____ un precio en cinco minutos.\n---\nComprador y vendedor **acordaron** un precio en cinco minutos.\n\n*acordar + infinitivo · acordar algo (ojo: acordarse de = recordar)*\n\n≠ **consensuar**: acuerdo aceptado por todos tras negociar\n---\nBuyer and seller **agreed on** a price in five minutes.",
+    "*Situación:* Reminding someone of a deal you two made.\n\nHabíamos ____ no hablar de trabajo los fines de semana.\n---\nHabíamos **acordado** no hablar de trabajo los fines de semana.\n\n*acordar + infinitivo · acordar algo (ojo: acordarse de = recordar)*\n\n≠ **consensuar**: acuerdo aceptado por todos tras negociar\n---\nWe had **agreed** not to talk about work on weekends.",
+    "*Situación:* News: the two countries agreed to a ceasefire.\n\nAmbos países han ____ un alto el fuego de 48 horas.\n---\nAmbos países han **acordado** un alto el fuego de 48 horas.\n\n*acordar + infinitivo · acordar algo (ojo: acordarse de = recordar)*\n\n≠ **consensuar**: acuerdo aceptado por todos tras negociar\n---\nBoth countries have **agreed to** a 48-hour ceasefire."
+   ]
+  },
+  {
+   "key": "consensuar",
+   "kind": "productive",
+   "card_id": "XslTyfPN",
+   "level": "m1",
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "*Situación:* After long negotiations, every group signs off on one text.\n\nTras meses de negociación, los grupos lograron ____ un texto común.\n---\nTras meses de negociación, los grupos lograron **consensuar** un texto común.\n\n*consensuar algo (con alguien / entre todos)*\n\n≠ **acordar**: simplemente decidir algo juntos, sin subrayar el proceso\n---\nAfter months of negotiation, the groups managed to **reach consensus on** a common text.",
+    "*Situación:* A manager: I won't impose the vacation schedule; the whole team will work it out.\n\nNo voy a imponer las vacaciones: las vamos a ____ entre todos.\n---\nNo voy a imponer las vacaciones: las vamos a **consensuar** entre todos.\n\n*consensuar algo (con alguien / entre todos)*\n\n≠ **acordar**: simplemente decidir algo juntos, sin subrayar el proceso\n---\nI'm not going to impose the vacation schedule: we'll **work it out together**.",
+    "*Situación:* Critics complain the reform was pushed through without anyone's buy-in.\n\nLos críticos dicen que la reforma no se ____ con nadie.\n---\nLos críticos dicen que la reforma no se **consensuó** con nadie.\n\n*consensuar algo (con alguien / entre todos)*\n\n≠ **acordar**: simplemente decidir algo juntos, sin subrayar el proceso\n---\nCritics say the reform wasn't **agreed with** anyone.",
+    "*Situación:* After much discussion, the family lands on a solution everyone accepts.\n\nDespués de mucho hablar, la familia ____ una solución que convencía a todos.\n---\nDespués de mucho hablar, la familia **consensuó** una solución que convencía a todos.\n\n*consensuar algo (con alguien / entre todos)*\n\n≠ **acordar**: simplemente decidir algo juntos, sin subrayar el proceso\n---\nAfter much discussion, the family **reached** a solution everyone was happy with."
+   ]
+  },
+  {
+   "key": "rescindir",
+   "kind": "productive",
+   "card_id": "g3cdQGvW",
+   "level": "m1",
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "*Situación:* Your landlord can end the lease if you don't pay.\n\nSi no pagas, el casero puede ____ el contrato de alquiler.\n---\nSi no pagas, el casero puede **rescindir** el contrato de alquiler.\n\n*rescindir un contrato / un acuerdo*\n\n≠ **revocar**: anular una decisión, orden o permiso\n---\nIf you don't pay, the landlord can **terminate** the lease.",
+    "*Situación:* Football news: club and player part ways by mutual agreement.\n\nEl club y el jugador ____ el contrato de mutuo acuerdo.\n---\nEl club y el jugador **rescindieron** el contrato de mutuo acuerdo.\n\n*rescindir un contrato / un acuerdo*\n\n≠ **revocar**: anular una decisión, orden o permiso\n---\nThe club and the player **terminated** the contract by mutual agreement.",
+    "*Situación:* The company is pulling out of a supply deal early.\n\nLa empresa ha decidido ____ el acuerdo de suministro antes de tiempo.\n---\nLa empresa ha decidido **rescindir** el acuerdo de suministro antes de tiempo.\n\n*rescindir un contrato / un acuerdo*\n\n≠ **revocar**: anular una decisión, orden o permiso\n---\nThe company has decided to **terminate** the supply agreement early.",
+    "*Situación:* A contract clause about ending it with notice.\n\nCualquiera de las partes podrá ____ el contrato con un preaviso de 30 días.\n---\nCualquiera de las partes podrá **rescindir** el contrato con un preaviso de 30 días.\n\n*rescindir un contrato / un acuerdo*\n\n≠ **revocar**: anular una decisión, orden o permiso\n---\nEither party may **terminate** the contract with 30 days' notice."
+   ]
+  },
+  {
+   "key": "revocar",
+   "kind": "productive",
+   "card_id": "dVBAtb83",
+   "level": "m1",
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "*Situación:* A higher court overturns a conviction.\n\nEl Supremo ____ la condena por falta de pruebas.\n---\nEl Supremo **revocó** la condena por falta de pruebas.\n\n*revocar una sentencia / un permiso / una orden / un poder*\n\n≠ **rescindir**: romper un contrato\n---\nThe Supreme Court **overturned** the conviction for lack of evidence.",
+    "*Situación:* City hall pulls a bar's license after complaints.\n\nEl ayuntamiento ____ la licencia del bar tras las quejas.\n---\nEl ayuntamiento **revocó** la licencia del bar tras las quejas.\n\n*revocar una sentencia / un permiso / una orden / un poder*\n\n≠ **rescindir**: romper un contrato\n---\nCity hall **revoked** the bar's license after the complaints.",
+    "*Situación:* You want to cancel the power of attorney you gave your brother.\n\nQuiero ____ el poder notarial que le di a mi hermano.\n---\nQuiero **revocar** el poder notarial que le di a mi hermano.\n\n*revocar una sentencia / un permiso / una orden / un poder*\n\n≠ **rescindir**: romper un contrato\n---\nI want to **revoke** the power of attorney I gave my brother.",
+    "*Situación:* A minister reverses an order he signed last week.\n\nEl ministro ____ la orden que había firmado una semana antes.\n---\nEl ministro **revocó** la orden que había firmado una semana antes.\n\n*revocar una sentencia / un permiso / una orden / un poder*\n\n≠ **rescindir**: romper un contrato\n---\nThe minister **rescinded** the order he had signed a week earlier."
+   ]
+  },
+  {
+   "key": "reembolsar",
+   "kind": "productive",
+   "card_id": "du0koaxd",
+   "level": "m1",
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "*Situación:* Shop policy: return the shoes within 30 days and get your money back.\n\nSi devuelve los zapatos en 30 días, le ____ el importe.\n---\nSi devuelve los zapatos en 30 días, le **reembolsamos** el importe.\n\n*reembolsar algo (a alguien) — devolver lo pagado*\n\n≠ **indemnizar**: pagar para compensar un daño\n---\nIf you return the shoes within 30 days, we'll **refund** the amount.",
+    "*Situación:* Work trip: the company will pay you back for the hotel.\n\nLa empresa me ____ el hotel cuando presente las facturas.\n---\nLa empresa me **reembolsará** el hotel cuando presente las facturas.\n\n*reembolsar algo (a alguien) — devolver lo pagado*\n\n≠ **indemnizar**: pagar para compensar un daño\n---\nThe company will **reimburse** me for the hotel when I submit the receipts.",
+    "*Situación:* The concert was canceled and you still haven't got your ticket money back.\n\nHan cancelado el concierto y todavía no me han ____ la entrada.\n---\nHan cancelado el concierto y todavía no me han **reembolsado** la entrada.\n\n*reembolsar algo (a alguien) — devolver lo pagado*\n\n≠ **indemnizar**: pagar para compensar un daño\n---\nThey canceled the concert and still haven't **refunded** my ticket.",
+    "*Situación:* Insurance pays you back for medical costs you fronted.\n\nEl seguro me ____ el 80 % de los gastos médicos que adelanté.\n---\nEl seguro me **reembolsó** el 80 % de los gastos médicos que adelanté.\n\n*reembolsar algo (a alguien) — devolver lo pagado*\n\n≠ **indemnizar**: pagar para compensar un daño\n---\nThe insurance **reimbursed** me 80% of the medical costs I paid up front."
+   ]
+  },
+  {
+   "key": "indemnizar",
+   "kind": "productive",
+   "card_id": "2s7NIVRW",
+   "level": "m1",
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "*Situación:* A six-hour delay: the airline owes passengers compensation on top of the ticket.\n\nLa aerolínea tendrá que ____ a los pasajeros por el retraso de seis horas.\n---\nLa aerolínea tendrá que **indemnizar** a los pasajeros por el retraso de seis horas.\n\n*indemnizar a alguien (por algo)*\n\n≠ **reembolsar**: devolver exactamente lo pagado\n---\nThe airline will have to **compensate** the passengers for the six-hour delay.",
+    "*Situación:* Unfair dismissal ruling.\n\nEl juez declaró improcedente el despido y obligó a la empresa a ____ al trabajador.\n---\nEl juez declaró improcedente el despido y obligó a la empresa a **indemnizar** al trabajador.\n\n*indemnizar a alguien (por algo)*\n\n≠ **reembolsar**: devolver exactamente lo pagado\n---\nThe judge ruled the dismissal unfair and ordered the company to **compensate** the worker.",
+    "*Situación:* Your leak flooded the neighbor's flat; your insurer paid for the damage.\n\nMi seguro ____ al vecino por los daños de la inundación.\n---\nMi seguro **indemnizó** al vecino por los daños de la inundación.\n\n*indemnizar a alguien (por algo)*\n\n≠ **reembolsar**: devolver exactamente lo pagado\n---\nMy insurance **compensated** the neighbor for the flood damage.",
+    "*Situación:* After the drought, the government will pay farmers for lost crops.\n\nEl Gobierno ____ a los agricultores por las cosechas perdidas.\n---\nEl Gobierno **indemnizará** a los agricultores por las cosechas perdidas.\n\n*indemnizar a alguien (por algo)*\n\n≠ **reembolsar**: devolver exactamente lo pagado\n---\nThe government will **compensate** farmers for the lost harvests."
+   ]
+  },
+  {
+   "key": "fomentar",
+   "kind": "productive",
+   "card_id": "F8V8cxDy",
+   "level": "m1",
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "*Situación:* Reading at home slowly builds a love of books.\n\nLeer en casa ____ el gusto por los libros.\n---\nLeer en casa **fomenta** el gusto por los libros.\n\n*fomentar + hábito/actitud/actividad (crecimiento gradual)*\n\n≠ **promover**: poner en marcha activamente; ascender a alguien\n---\nReading at home **fosters** a love of books.",
+    "*Situación:* Critics say the app feeds addiction.\n\nLos críticos dicen que la aplicación ____ la adicción.\n---\nLos críticos dicen que la aplicación **fomenta** la adicción.\n\n*fomentar + hábito/actitud/actividad (crecimiento gradual)*\n\n≠ **promover**: poner en marcha activamente; ascender a alguien\n---\nCritics say the app **encourages** addiction.",
+    "*Situación:* A good teacher creates a climate of cooperation.\n\nUn buen profesor ____ la cooperación entre sus alumnos.\n---\nUn buen profesor **fomenta** la cooperación entre sus alumnos.\n\n*fomentar + hábito/actitud/actividad (crecimiento gradual)*\n\n≠ **promover**: poner en marcha activamente; ascender a alguien\n---\nA good teacher **fosters** cooperation among his students.",
+    "*Situación:* Inequality breeds resentment.\n\nLa desigualdad ____ el resentimiento.\n---\nLa desigualdad **fomenta** el resentimiento.\n\n*fomentar + hábito/actitud/actividad (crecimiento gradual)*\n\n≠ **promover**: poner en marcha activamente; ascender a alguien\n---\nInequality **breeds** resentment."
+   ]
+  },
+  {
+   "key": "promover",
+   "kind": "productive",
+   "card_id": "s1zrhFeY",
+   "level": "m1",
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "*Situación:* Some neighbors launched a petition.\n\nUn grupo de vecinos ha ____ una recogida de firmas.\n---\nUn grupo de vecinos ha **promovido** una recogida de firmas.\n\n*promover una iniciativa/ley/campaña · promover a alguien a + cargo*\n\n≠ **fomentar**: hacer crecer algo poco a poco\n---\nA group of neighbors has **launched** a petition.",
+    "*Situación:* She got a promotion to CEO in March.\n\nLa ____ a directora general en marzo.\n---\nLa **promovieron** a directora general en marzo.\n\n*promover una iniciativa/ley/campaña · promover a alguien a + cargo*\n\n≠ **fomentar**: hacer crecer algo poco a poco\n---\nShe was **promoted** to CEO in March.",
+    "*Situación:* Naming the party that pushed the law through.\n\nFue el partido verde el que ____ la ley.\n---\nFue el partido verde el que **promovió** la ley.\n\n*promover una iniciativa/ley/campaña · promover a alguien a + cargo*\n\n≠ **fomentar**: hacer crecer algo poco a poco\n---\nIt was the Green Party that **sponsored** the law.",
+    "*Situación:* A foundation that sets up cultural projects in rural areas.\n\nLa fundación ____ proyectos culturales en zonas rurales.\n---\nLa fundación **promueve** proyectos culturales en zonas rurales.\n\n*promover una iniciativa/ley/campaña · promover a alguien a + cargo*\n\n≠ **fomentar**: hacer crecer algo poco a poco\n---\nThe foundation **promotes** cultural projects in rural areas."
+   ]
+  },
+  {
+   "key": "eliminar",
+   "kind": "productive",
+   "card_id": "Nh8wrsKL",
+   "level": "m1",
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "*Situación:* Editing a document: get rid of the repeated paragraphs.\n\n____ los párrafos repetidos antes de enviarlo.\n---\n**Elimina** los párrafos repetidos antes de enviarlo.\n\n*eliminar algo · quedar eliminado (por perder)*\n\n≠ **descalificar**: expulsar por romper las reglas\n---\n**Delete** the repeated paragraphs before sending it.",
+    "*Situación:* Your team was knocked out in the first round.\n\nMi equipo quedó ____ en la primera ronda.\n---\nMi equipo quedó **eliminado** en la primera ronda.\n\n*eliminar algo · quedar eliminado (por perder)*\n\n≠ **descalificar**: expulsar por romper las reglas\n---\nMy team was **knocked out** in the first round.",
+    "*Situación:* A doctor tells you to cut sugar out completely.\n\nLe recomiendo ____ el azúcar de su dieta.\n---\nLe recomiendo **eliminar** el azúcar de su dieta.\n\n*eliminar algo · quedar eliminado (por perder)*\n\n≠ **descalificar**: expulsar por romper las reglas\n---\nI recommend you **cut** sugar **out** of your diet.",
+    "*Situación:* Reality show: the audience voted a contestant off.\n\nEl público ____ a la concursante con el 60 % de los votos.\n---\nEl público **eliminó** a la concursante con el 60 % de los votos.\n\n*eliminar algo · quedar eliminado (por perder)*\n\n≠ **descalificar**: expulsar por romper las reglas\n---\nThe audience **voted off** the contestant with 60% of the vote."
+   ]
+  },
+  {
+   "key": "descalificar",
+   "kind": "productive",
+   "card_id": "uhhMhy0Q",
+   "level": "m1",
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "*Situación:* A swimmer is thrown out for a false start.\n\n____ al nadador por salida nula.\n---\n**Descalificaron** al nadador por salida nula.\n\n*descalificar a alguien (por + infracción)*\n\n≠ **eliminar**: quedar fuera por perder\n---\nThey **disqualified** the swimmer for a false start.",
+    "*Situación:* A firm is thrown out of a public tender for missing paperwork.\n\nLa empresa fue ____ del concurso por no presentar la documentación.\n---\nLa empresa fue **descalificada** del concurso por no presentar la documentación.\n\n*descalificar a alguien (por + infracción)*\n\n≠ **eliminar**: quedar fuera por perder\n---\nThe company was **disqualified** from the tender for not submitting the paperwork.",
+    "*Situación:* A chess player is caught checking their phone.\n\nEl árbitro ____ al jugador por consultar el móvil durante la partida.\n---\nEl árbitro **descalificó** al jugador por consultar el móvil durante la partida.\n\n*descalificar a alguien (por + infracción)*\n\n≠ **eliminar**: quedar fuera por perder\n---\nThe referee **disqualified** the player for checking his phone during the game.",
+    "*Situación:* Contest rules about plagiarism.\n\nSi se detecta plagio, el trabajo quedará ____ automáticamente.\n---\nSi se detecta plagio, el trabajo quedará **descalificado** automáticamente.\n\n*descalificar a alguien (por + infracción)*\n\n≠ **eliminar**: quedar fuera por perder\n---\nIf plagiarism is detected, the entry will be automatically **disqualified**."
+   ]
+  },
+  {
+   "key": "emitir",
+   "kind": "productive",
+   "card_id": "OUxipD6o",
+   "level": "m1",
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "*Situación:* Public TV will air the final live.\n\nLa televisión pública ____ la final en directo.\n---\nLa televisión pública **emitirá** la final en directo.\n\n*emitir un programa/comunicado/señal/sonido/billetes/opinión*\n\n≠ **expedir**: extender un documento oficial\n---\nPublic TV will **broadcast** the final live.",
+    "*Situación:* The company put out a statement denying everything.\n\nLa empresa ____ un comunicado negando las acusaciones.\n---\nLa empresa **emitió** un comunicado negando las acusaciones.\n\n*emitir un programa/comunicado/señal/sonido/billetes/opinión*\n\n≠ **expedir**: extender un documento oficial\n---\nThe company **issued** a statement denying the accusations.",
+    "*Situación:* The device beeps when the battery is low.\n\nEl aparato ____ un pitido cuando queda poca batería.\n---\nEl aparato **emite** un pitido cuando queda poca batería.\n\n*emitir un programa/comunicado/señal/sonido/billetes/opinión*\n\n≠ **expedir**: extender un documento oficial\n---\nThe device **gives off** a beep when the battery is low.",
+    "*Situación:* The central bank will put new banknotes into circulation.\n\nEl Banco Central ____ billetes nuevos el año que viene.\n---\nEl Banco Central **emitirá** billetes nuevos el año que viene.\n\n*emitir un programa/comunicado/señal/sonido/billetes/opinión*\n\n≠ **expedir**: extender un documento oficial\n---\nThe Central Bank will **issue** new banknotes next year."
+   ]
+  },
+  {
+   "key": "expedir",
+   "kind": "productive",
+   "card_id": "ZcY9UsZk",
+   "level": "m1",
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "*Situación:* The civil registry produces birth certificates within 24 hours.\n\nEl Registro Civil ____ certificados de nacimiento en 24 horas.\n---\nEl Registro Civil **expide** certificados de nacimiento en 24 horas.\n\n*expedir un pasaporte/certificado/título/permiso*\n\n≠ **emitir**: lanzar o difundir (señal, sonido, comunicado)\n---\nThe Civil Registry **issues** birth certificates within 24 hours.",
+    "*Situación:* Asking which authority gave someone this license.\n\n¿Qué organismo le ____ este permiso de conducir?\n---\n¿Qué organismo le **expidió** este permiso de conducir?\n\n*expedir un pasaporte/certificado/título/permiso*\n\n≠ **emitir**: lanzar o difundir (señal, sonido, comunicado)\n---\nWhich agency **issued** you this driver's license?",
+    "*Situación:* The diploma came from the University of Salamanca.\n\nEl título fue ____ por la Universidad de Salamanca.\n---\nEl título fue **expedido** por la Universidad de Salamanca.\n\n*expedir un pasaporte/certificado/título/permiso*\n\n≠ **emitir**: lanzar o difundir (señal, sonido, comunicado)\n---\nThe degree was **issued** by the University of Salamanca.",
+    "*Situación:* At this police station they hand you the passport on the spot.\n\nEn esta comisaría te ____ el pasaporte en el momento.\n---\nEn esta comisaría te **expiden** el pasaporte en el momento.\n\n*expedir un pasaporte/certificado/título/permiso*\n\n≠ **emitir**: lanzar o difundir (señal, sonido, comunicado)\n---\nAt this police station they **issue** your passport on the spot."
+   ]
+  },
+  {
+   "key": "requerir",
+   "kind": "productive",
+   "card_id": "tjckp8S8",
+   "level": "m1",
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "*Situación:* Job ad: advanced English is a requirement.\n\nSe ____ nivel avanzado de inglés.\n---\nSe **requiere** nivel avanzado de inglés.\n\n*requerir algo · se requiere · requerir a alguien que + subj. (legal)*\n\n≠ **exigir**: pedir con firmeza, como un derecho\n---\nAdvanced English **required**.",
+    "*Situación:* This recipe takes a lot of prep time.\n\nEsta receta ____ mucho tiempo de preparación.\n---\nEsta receta **requiere** mucho tiempo de preparación.\n\n*requerir algo · se requiere · requerir a alguien que + subj. (legal)*\n\n≠ **exigir**: pedir con firmeza, como un derecho\n---\nThis recipe **requires** a lot of prep time.",
+    "*Situación:* A court formally summons a witness.\n\nEl juzgado lo ____ para que compareciera el lunes.\n---\nEl juzgado lo **requirió** para que compareciera el lunes.\n\n*requerir algo · se requiere · requerir a alguien que + subj. (legal)*\n\n≠ **exigir**: pedir con firmeza, como un derecho\n---\nThe court **summoned** him to appear on Monday.",
+    "*Situación:* The situation needs urgent attention.\n\nLa situación ____ atención inmediata.\n---\nLa situación **requiere** atención inmediata.\n\n*requerir algo · se requiere · requerir a alguien que + subj. (legal)*\n\n≠ **exigir**: pedir con firmeza, como un derecho\n---\nThe situation **requires** immediate attention."
+   ]
+  },
+  {
+   "key": "exigir",
+   "kind": "productive",
+   "card_id": "9isJIpSK",
+   "level": "m1",
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "*Situación:* Protesters demand the minister step down.\n\nLos manifestantes ____ la dimisión del ministro.\n---\nLos manifestantes **exigen** la dimisión del ministro.\n\n*exigir algo (a alguien) · exigir que + subj.*\n\n≠ **requerir**: necesitar (sin presión)\n---\nThe protesters **demand** the minister's resignation.",
+    "*Situación:* An angry customer insists on talking to the manager.\n\nUn cliente ____ hablar con el encargado.\n---\nUn cliente **exige** hablar con el encargado.\n\n*exigir algo (a alguien) · exigir que + subj.*\n\n≠ **requerir**: necesitar (sin presión)\n---\nA customer **is demanding** to speak to the manager.",
+    "*Situación:* Your perfectionist boss.\n\nMi jefa nos ____ que todo esté perfecto.\n---\nMi jefa nos **exige** que todo esté perfecto.\n\n*exigir algo (a alguien) · exigir que + subj.*\n\n≠ **requerir**: necesitar (sin presión)\n---\nMy boss **demands** that everything be perfect.",
+    "*Situación:* You insist on a written explanation, as is your right.\n\n____ una explicación por escrito; tengo derecho a ella.\n---\n**Exijo** una explicación por escrito; tengo derecho a ella.\n\n*exigir algo (a alguien) · exigir que + subj.*\n\n≠ **requerir**: necesitar (sin presión)\n---\nI **demand** a written explanation; I'm entitled to it."
+   ]
+  },
+  {
+   "key": "proveer",
+   "kind": "productive",
+   "card_id": "CpTLp6XH",
+   "level": "m1",
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "*Situación:* The organization equipped the volunteers with gloves and masks.\n\nLa organización ____ a los voluntarios de guantes y mascarillas.\n---\nLa organización **proveyó** a los voluntarios de guantes y mascarillas.\n\n*proveer a alguien de algo · proveerse de algo*\n\n≠ **abastecer**: suministro regular de consumo (agua, comida, combustible)\n---\nThe organization **provided** the volunteers with gloves and masks.",
+    "*Situación:* The school gives each student a tablet.\n\nEl colegio ____ a cada alumno de una tableta.\n---\nEl colegio **provee** a cada alumno de una tableta.\n\n*proveer a alguien de algo · proveerse de algo*\n\n≠ **abastecer**: suministro regular de consumo (agua, comida, combustible)\n---\nThe school **provides** each student with a tablet.",
+    "*Situación:* Before the hike, you got yourselves maps and a compass.\n\nAntes de la excursión nos ____ de mapas y una brújula.\n---\nAntes de la excursión nos **proveímos** de mapas y una brújula.\n\n*proveer a alguien de algo · proveerse de algo*\n\n≠ **abastecer**: suministro regular de consumo (agua, comida, combustible)\n---\nBefore the hike we **equipped ourselves** with maps and a compass.",
+    "*Situación:* The ministry will equip hospitals with new machines.\n\nEl ministerio ____ a los hospitales de nuevos equipos.\n---\nEl ministerio **proveerá** a los hospitales de nuevos equipos.\n\n*proveer a alguien de algo · proveerse de algo*\n\n≠ **abastecer**: suministro regular de consumo (agua, comida, combustible)\n---\nThe ministry will **provide** hospitals with new equipment."
+   ]
+  },
+  {
+   "key": "abastecer",
+   "kind": "productive",
+   "card_id": "qf009Lym",
+   "level": "m1",
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "*Situación:* A single power plant supplies the whole island.\n\nUna sola central ____ de electricidad a toda la isla.\n---\nUna sola central **abastece** de electricidad a toda la isla.\n\n*abastecer a/X de agua/comida/combustible · abastecerse de*\n\n≠ **proveer**: dar lo necesario, en general\n---\nA single power plant **supplies** the whole island with electricity.",
+    "*Situación:* Trucks restock the supermarkets every morning.\n\nLos camiones ____ los supermercados cada mañana.\n---\nLos camiones **abastecen** los supermercados cada mañana.\n\n*abastecer a/X de agua/comida/combustible · abastecerse de*\n\n≠ **proveer**: dar lo necesario, en general\n---\nThe trucks **supply** the supermarkets every morning.",
+    "*Situación:* Before the snowstorm, villagers stocked up on firewood and food.\n\nAntes de la nevada, los vecinos se ____ de leña y comida.\n---\nAntes de la nevada, los vecinos se **abastecieron** de leña y comida.\n\n*abastecer a/X de agua/comida/combustible · abastecerse de*\n\n≠ **proveer**: dar lo necesario, en general\n---\nBefore the snowfall, the villagers **stocked up** on firewood and food.",
+    "*Situación:* The aqueduct kept the city in water for centuries.\n\nEl acueducto ____ de agua a la ciudad durante siglos.\n---\nEl acueducto **abasteció** de agua a la ciudad durante siglos.\n\n*abastecer a/X de agua/comida/combustible · abastecerse de*\n\n≠ **proveer**: dar lo necesario, en general\n---\nThe aqueduct **supplied** the city with water for centuries."
+   ]
+  },
+  {
+   "key": "estipular",
+   "kind": "productive",
+   "card_id": "I099JDJx",
+   "level": "m1",
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "*Situación:* The lease sets a two-year minimum stay.\n\nEl contrato ____ una permanencia mínima de dos años.\n---\nEl contrato **estipula** una permanencia mínima de dos años.\n\n*estipular algo / que... · lo estipulado · el plazo estipulado*\n\n≠ **disponer**: ordenar (una autoridad); disponer de = tener\n---\nThe contract **stipulates** a minimum two-year term.",
+    "*Situación:* They paid within the deadline written into the contract.\n\nPagaron dentro del plazo ____.\n---\nPagaron dentro del plazo **estipulado**.\n\n*estipular algo / que... · lo estipulado · el plazo estipulado*\n\n≠ **disponer**: ordenar (una autoridad); disponer de = tener\n---\nThey paid within the **stipulated** deadline.",
+    "*Situación:* The deal set the price at two million.\n\nEn el acuerdo se ____ un precio de dos millones.\n---\nEn el acuerdo se **estipuló** un precio de dos millones.\n\n*estipular algo / que... · lo estipulado · el plazo estipulado*\n\n≠ **disponer**: ordenar (una autoridad); disponer de = tener\n---\nThe agreement **stipulated** a price of two million.",
+    "*Situación:* That's not what the two of you wrote into the contract.\n\nEso no es lo que ____ en el contrato que firmamos.\n---\nEso no es lo que **estipulamos** en el contrato que firmamos.\n\n*estipular algo / que... · lo estipulado · el plazo estipulado*\n\n≠ **disponer**: ordenar (una autoridad); disponer de = tener\n---\nThat's not what we **stipulated** in the contract we signed."
+   ]
+  },
+  {
+   "key": "disponer",
+   "kind": "productive",
+   "card_id": "IBTFGsFl",
+   "level": "m1",
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "*Situación:* Flat listing: it has two bathrooms and a terrace.\n\nEl piso ____ de dos baños y terraza.\n---\nEl piso **dispone** de dos baños y terraza.\n\n*disponer de algo (tener) · disponer que/algo (ordenar) · disponerse a (estar a punto de)*\n\n≠ **estipular**: fijar una condición por escrito en un acuerdo\n---\nThe flat **has** two bathrooms and a terrace.",
+    "*Situación:* A decree ordered the borders closed.\n\nUn decreto ____ el cierre de las fronteras.\n---\nUn decreto **dispuso** el cierre de las fronteras.\n\n*disponer de algo (tener) · disponer que/algo (ordenar) · disponerse a (estar a punto de)*\n\n≠ **estipular**: fijar una condición por escrito en un acuerdo\n---\nA decree **ordered** the closure of the borders.",
+    "*Situación:* You don't have much time, so you'll be brief.\n\nNo ____ de mucho tiempo, así que seré breve.\n---\nNo **disponemos** de mucho tiempo, así que seré breve.\n\n*disponer de algo (tener) · disponer que/algo (ordenar) · disponerse a (estar a punto de)*\n\n≠ **estipular**: fijar una condición por escrito en un acuerdo\n---\nWe don't **have** much time, so I'll be brief.",
+    "*Situación:* She was about to leave when the phone rang.\n\nSe ____ a salir cuando sonó el teléfono.\n---\nSe **disponía** a salir cuando sonó el teléfono.\n\n*disponer de algo (tener) · disponer que/algo (ordenar) · disponerse a (estar a punto de)*\n\n≠ **estipular**: fijar una condición por escrito en un acuerdo\n---\nShe **was about** to leave when the phone rang."
+   ]
+  },
+  {
+   "key": "adjuntar/acompañar",
+   "kind": "discrimination",
+   "card_id": "uZ1J6ojG",
+   "level": null,
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "¿**adjuntar** o **acompañar**? *(conjuga)*\n\n1. Te ____ el billete en el correo.\n2. ¿Me ____ al médico mañana?\n---\n1. Te **adjunto** el billete en el correo.\n2. ¿Me **acompañas** al médico mañana?\n\n**adjuntar** = añadir un archivo/documento · **acompañar** = ir o estar con alguien (o con algo: comida, música). *En cartas formales también se dice «se acompaña copia», pero en correos: adjuntar.*\n---\nI'm attaching the ticket in the email. / Will you come with me to the doctor tomorrow?",
+    "¿**adjuntar** o **acompañar**? *(conjuga)*\n\n1. El pan sirve para ____ la sopa.\n2. No olvides ____ el justificante de pago.\n---\n1. El pan sirve para **acompañar** la sopa.\n2. No olvides **adjuntar** el justificante de pago.\n\n**adjuntar** = añadir un archivo/documento · **acompañar** = ir o estar con alguien (o con algo: comida, música). *En cartas formales también se dice «se acompaña copia», pero en correos: adjuntar.*\n---\nBread is for having with the soup. / Don't forget to attach the proof of payment.",
+    "¿**adjuntar** o **acompañar**? *(conjuga)*\n\n1. Su madre lo ____ el primer día de colegio.\n2. ____ las fotos en un archivo comprimido.\n---\n1. Su madre lo **acompañó** el primer día de colegio.\n2. **Adjunté** las fotos en un archivo comprimido.\n\n**adjuntar** = añadir un archivo/documento · **acompañar** = ir o estar con alguien (o con algo: comida, música). *En cartas formales también se dice «se acompaña copia», pero en correos: adjuntar.*\n---\nHis mother went with him on the first day of school. / I attached the photos in a zip file."
+   ]
+  },
+  {
+   "key": "acordar/consensuar",
+   "kind": "discrimination",
+   "card_id": "UYAtrY9c",
+   "level": null,
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "¿**acordar** o **consensuar**? *(conjuga)*\n\n1. Los 27 países tardaron dos años en ____ el texto.\n2. ____ quedar a las ocho, ¿no?\n---\n1. Los 27 países tardaron dos años en **consensuar** el texto.\n2. **Acordamos** quedar a las ocho, ¿no?\n\n**acordar** = decidir algo juntos (rápido o no) · **consensuar** = llegar a algo que *todos* aceptan, tras deliberar.\n---\nThe 27 countries took two years to reach consensus on the text. / We agreed to meet at eight, right?",
+    "¿**acordar** o **consensuar**? *(conjuga)*\n\n1. Mi socio y yo ____ repartir los beneficios a medias.\n2. La norma se ____ con sindicatos, patronal y Gobierno tras un año de diálogo.\n---\n1. Mi socio y yo **acordamos** repartir los beneficios a medias.\n2. La norma se **consensuó** con sindicatos, patronal y Gobierno tras un año de diálogo.\n\n**acordar** = decidir algo juntos (rápido o no) · **consensuar** = llegar a algo que *todos* aceptan, tras deliberar.\n---\nMy partner and I agreed to split the profits. / The rule was agreed by unions, employers and government after a year of dialogue.",
+    "¿**acordar** o **consensuar**? *(conjuga)*\n\n1. Es una decisión importante: hay que ____ con todo el claustro.\n2. El juez y los abogados ____ aplazar la vista.\n---\n1. Es una decisión importante: hay que **consensuarla** con todo el claustro.\n2. El juez y los abogados **acordaron** aplazar la vista.\n\n**acordar** = decidir algo juntos (rápido o no) · **consensuar** = llegar a algo que *todos* aceptan, tras deliberar.\n---\nIt's an important decision: it has to be agreed with the whole faculty. / The judge and the lawyers agreed to postpone the hearing."
+   ]
+  },
+  {
+   "key": "rescindir/revocar",
+   "kind": "discrimination",
+   "card_id": "zVlu1IQj",
+   "level": null,
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "¿**rescindir** o **revocar**? *(conjuga)*\n\n1. El tribunal ____ la sentencia.\n2. La empresa ____ el contrato de alquiler del local.\n---\n1. El tribunal **revocó** la sentencia.\n2. La empresa **rescindió** el contrato de alquiler del local.\n\n**rescindir** → un *contrato* o acuerdo · **revocar** → una *decisión, sentencia, permiso, orden o poder*.\n---\nThe court overturned the ruling. / The company terminated the lease on the premises.",
+    "¿**rescindir** o **revocar**? *(conjuga)*\n\n1. Me han ____ el permiso de residencia.\n2. Puedo ____ el contrato de telefonía sin penalización.\n---\n1. Me han **revocado** el permiso de residencia.\n2. Puedo **rescindir** el contrato de telefonía sin penalización.\n\n**rescindir** → un *contrato* o acuerdo · **revocar** → una *decisión, sentencia, permiso, orden o poder*.\n---\nThey've revoked my residence permit. / I can cancel the phone contract without a penalty.",
+    "¿**rescindir** o **revocar**? *(conjuga)*\n\n1. La editorial ____ el contrato con el autor por incumplimiento.\n2. El Gobierno ____ el nombramiento del embajador.\n---\n1. La editorial **rescindió** el contrato con el autor por incumplimiento.\n2. El Gobierno **revocó** el nombramiento del embajador.\n\n**rescindir** → un *contrato* o acuerdo · **revocar** → una *decisión, sentencia, permiso, orden o poder*.\n---\nThe publisher terminated the author's contract for breach. / The government revoked the ambassador's appointment."
+   ]
+  },
+  {
+   "key": "reembolsar/indemnizar",
+   "kind": "discrimination",
+   "card_id": "FDJL3Ezx",
+   "level": null,
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "¿**reembolsar** o **indemnizar**? *(conjuga)*\n\n1. Le ____ el precio del billete.\n2. Además, lo ____ con 600 € por el retraso.\n---\n1. Le **reembolsaron** el precio del billete.\n2. Además, lo **indemnizaron** con 600 € por el retraso.\n\n**reembolsar** = devolver *lo que pagaste* · **indemnizar** = pagar *por un daño* (puede ser mucho más de lo que pagaste). Ojo: se reembolsa *algo*; se indemniza *a alguien*.\n---\nThey refunded him the ticket price. / They also compensated him with €600 for the delay.",
+    "¿**reembolsar** o **indemnizar**? *(conjuga)*\n\n1. La compañía tuvo que ____ a las familias de las víctimas.\n2. Si no está satisfecho, le ____ su dinero.\n---\n1. La compañía tuvo que **indemnizar** a las familias de las víctimas.\n2. Si no está satisfecho, le **reembolsamos** su dinero.\n\n**reembolsar** = devolver *lo que pagaste* · **indemnizar** = pagar *por un daño* (puede ser mucho más de lo que pagaste). Ojo: se reembolsa *algo*; se indemniza *a alguien*.\n---\nThe company had to compensate the victims' families. / If you're not satisfied, we'll refund your money.",
+    "¿**reembolsar** o **indemnizar**? *(conjuga)*\n\n1. La empresa me ____ los gastos del viaje.\n2. El conductor culpable deberá ____ al herido.\n---\n1. La empresa me **reembolsó** los gastos del viaje.\n2. El conductor culpable deberá **indemnizar** al herido.\n\n**reembolsar** = devolver *lo que pagaste* · **indemnizar** = pagar *por un daño* (puede ser mucho más de lo que pagaste). Ojo: se reembolsa *algo*; se indemniza *a alguien*.\n---\nThe company reimbursed my travel expenses. / The driver at fault will have to compensate the injured person."
+   ]
+  },
+  {
+   "key": "fomentar/promover",
+   "kind": "discrimination",
+   "card_id": "tcuWPTsO",
+   "level": null,
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "¿**fomentar** o **promover**? *(conjuga)*\n\n1. Este ambiente de trabajo ____ la creatividad.\n2. La ____ a jefa de departamento.\n---\n1. Este ambiente de trabajo **fomenta** la creatividad.\n2. La **promovieron** a jefa de departamento.\n\n**fomentar** = hacer crecer poco a poco (hábitos, actitudes, un clima) · **promover** = impulsar activamente una iniciativa concreta (ley, campaña, consulta) o *ascender* a alguien. Se solapan en «fomentar/promover el turismo».\n---\nThis work environment fosters creativity. / They promoted her to head of department.",
+    "¿**fomentar** o **promover**? *(conjuga)*\n\n1. El alcalde ____ una consulta popular sobre el parque.\n2. ¿Los videojuegos violentos ____ la agresividad?\n---\n1. El alcalde **promovió** una consulta popular sobre el parque.\n2. ¿Los videojuegos violentos **fomentan** la agresividad?\n\n**fomentar** = hacer crecer poco a poco (hábitos, actitudes, un clima) · **promover** = impulsar activamente una iniciativa concreta (ley, campaña, consulta) o *ascender* a alguien. Se solapan en «fomentar/promover el turismo».\n---\nThe mayor initiated a referendum on the park. / Do violent video games encourage aggression?",
+    "¿**fomentar** o **promover**? *(conjuga)*\n\n1. Ese diputado ____ la reforma de la ley electoral.\n2. Hablar con los niños sobre lo que leen ____ su comprensión.\n---\n1. Ese diputado **promovió** la reforma de la ley electoral.\n2. Hablar con los niños sobre lo que leen **fomenta** su comprensión.\n\n**fomentar** = hacer crecer poco a poco (hábitos, actitudes, un clima) · **promover** = impulsar activamente una iniciativa concreta (ley, campaña, consulta) o *ascender* a alguien. Se solapan en «fomentar/promover el turismo».\n---\nThat MP sponsored the electoral reform. / Talking with children about what they read fosters their comprehension."
+   ]
+  },
+  {
+   "key": "eliminar/descalificar",
+   "kind": "discrimination",
+   "card_id": "xksW72ST",
+   "level": null,
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "¿**eliminar** o **descalificar**? *(conjuga)*\n\n1. Lo ____ por dopaje.\n2. Lo ____ en semifinales: perdió 3-1.\n---\n1. Lo **descalificaron** por dopaje.\n2. Lo **eliminaron** en semifinales: perdió 3-1.\n\n**eliminar** = quitar; en competición, dejar fuera *por perder* · **descalificar** = expulsar *por romper las reglas*.\n---\nHe was disqualified for doping. / He was knocked out in the semifinals: he lost 3–1.",
+    "¿**eliminar** o **descalificar**? *(conjuga)*\n\n1. ____ tu cuenta si ya no la usas.\n2. El jurado ____ el cuadro porque el autor superaba la edad que exigían las bases.\n---\n1. **Elimina** tu cuenta si ya no la usas.\n2. El jurado **descalificó** el cuadro porque el autor superaba la edad que exigían las bases.\n\n**eliminar** = quitar; en competición, dejar fuera *por perder* · **descalificar** = expulsar *por romper las reglas*.\n---\nDelete your account if you don't use it anymore. / The jury disqualified the painting because the artist was over the age limit in the rules.",
+    "¿**eliminar** o **descalificar**? *(conjuga)*\n\n1. Los jueces ____ a la atleta por pisar la línea.\n2. Brasil fue ____ por Croacia en los penaltis.\n---\n1. Los jueces **descalificaron** a la atleta por pisar la línea.\n2. Brasil fue **eliminado** por Croacia en los penaltis.\n\n**eliminar** = quitar; en competición, dejar fuera *por perder* · **descalificar** = expulsar *por romper las reglas*.\n---\nThe judges disqualified the athlete for stepping on the line. / Brazil was knocked out by Croatia on penalties."
+   ]
+  },
+  {
+   "key": "emitir/expedir",
+   "kind": "discrimination",
+   "card_id": "TgWk5cln",
+   "level": null,
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "¿**emitir** o **expedir**? *(conjuga)*\n\n1. La radio ____ el partido en directo.\n2. El consulado ____ visados en 48 horas.\n---\n1. La radio **emite** el partido en directo.\n2. El consulado **expide** visados en 48 horas.\n\n**emitir** = lanzar o difundir (programa, comunicado, luz, sonido, moneda) · **expedir** = extender un *documento oficial* (pasaporte, título, certificado).\n---\nThe radio broadcasts the match live. / The consulate issues visas within 48 hours.",
+    "¿**emitir** o **expedir**? *(conjuga)*\n\n1. ¿Quién te ____ este certificado?\n2. La Casa Real ____ un comunicado esta mañana.\n---\n1. ¿Quién te **expidió** este certificado?\n2. La Casa Real **emitió** un comunicado esta mañana.\n\n**emitir** = lanzar o difundir (programa, comunicado, luz, sonido, moneda) · **expedir** = extender un *documento oficial* (pasaporte, título, certificado).\n---\nWho issued you this certificate? / The Royal Household released a statement this morning.",
+    "¿**emitir** o **expedir**? *(conjuga)*\n\n1. Las luciérnagas ____ luz.\n2. La universidad tarda meses en ____ los títulos.\n---\n1. Las luciérnagas **emiten** luz.\n2. La universidad tarda meses en **expedir** los títulos.\n\n**emitir** = lanzar o difundir (programa, comunicado, luz, sonido, moneda) · **expedir** = extender un *documento oficial* (pasaporte, título, certificado).\n---\nFireflies give off light. / The university takes months to issue diplomas."
+   ]
+  },
+  {
+   "key": "requerir/exigir",
+   "kind": "discrimination",
+   "card_id": "A3nNz4WR",
+   "level": null,
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "¿**requerir** o **exigir**? *(conjuga)*\n\n1. Este trabajo ____ mucha concentración.\n2. Los vecinos le ____ al ayuntamiento que arregle la calle ya.\n---\n1. Este trabajo **requiere** mucha concentración.\n2. Los vecinos le **exigen** al ayuntamiento que arregle la calle ya.\n\n**requerir** = necesitar (neutro; «se requiere» en requisitos) · **exigir** = pedir con firmeza, como un derecho, sin aceptar un no. «Se exige» también aparece en requisitos, pero suena más estricto.\n---\nThis work requires a lot of concentration. / The residents are demanding that the council fix the street now.",
+    "¿**requerir** o **exigir**? *(conjuga)*\n\n1. ¡____ hablar con mi abogado!\n2. Para el visado se ____ un seguro médico.\n---\n1. ¡**Exijo** hablar con mi abogado!\n2. Para el visado se **requiere** un seguro médico.\n\n**requerir** = necesitar (neutro; «se requiere» en requisitos) · **exigir** = pedir con firmeza, como un derecho, sin aceptar un no. «Se exige» también aparece en requisitos, pero suena más estricto.\n---\nI demand to speak to my lawyer! / Health insurance is required for the visa.",
+    "¿**requerir** o **exigir**? *(conjuga)*\n\n1. El sindicato ____ una subida salarial inmediata.\n2. El proyecto ____ una inversión de dos millones.\n---\n1. El sindicato **exige** una subida salarial inmediata.\n2. El proyecto **requiere** una inversión de dos millones.\n\n**requerir** = necesitar (neutro; «se requiere» en requisitos) · **exigir** = pedir con firmeza, como un derecho, sin aceptar un no. «Se exige» también aparece en requisitos, pero suena más estricto.\n---\nThe union demands an immediate pay rise. / The project requires an investment of two million."
+   ]
+  },
+  {
+   "key": "proveer/abastecer",
+   "kind": "discrimination",
+   "card_id": "6ng16Zz1",
+   "level": null,
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "¿**proveer** o **abastecer**? *(conjuga)*\n\n1. El embalse ____ de agua a tres pueblos.\n2. La empresa ____ a sus empleados de un portátil.\n---\n1. El embalse **abastece** de agua a tres pueblos.\n2. La empresa **provee** a sus empleados de un portátil.\n\n**proveer** = dar a alguien lo que necesita para un fin (equipo, medios) · **abastecer** = suministrar de forma *regular* algo que se consume (agua, comida, energía, combustible).\n---\nThe reservoir supplies three villages with water. / The company provides its employees with a laptop.",
+    "¿**proveer** o **abastecer**? *(conjuga)*\n\n1. Los barcos ____ de combustible a la isla cada semana.\n2. Nos ____ de linternas por si se iba la luz.\n---\n1. Los barcos **abastecen** de combustible a la isla cada semana.\n2. Nos **proveímos** de linternas por si se iba la luz.\n\n**proveer** = dar a alguien lo que necesita para un fin (equipo, medios) · **abastecer** = suministrar de forma *regular* algo que se consume (agua, comida, energía, combustible).\n---\nShips supply the island with fuel every week. / We got ourselves flashlights in case the power went out.",
+    "¿**proveer** o **abastecer**? *(conjuga)*\n\n1. El Estado debe ____ a los jueces de los medios necesarios.\n2. Antes del huracán, la gente se ____ de agua y conservas.\n---\n1. El Estado debe **proveer** a los jueces de los medios necesarios.\n2. Antes del huracán, la gente se **abasteció** de agua y conservas.\n\n**proveer** = dar a alguien lo que necesita para un fin (equipo, medios) · **abastecer** = suministrar de forma *regular* algo que se consume (agua, comida, energía, combustible).\n---\nThe state must provide judges with the necessary resources. / Before the hurricane, people stocked up on water and canned food."
+   ]
+  },
+  {
+   "key": "estipular/disponer",
+   "kind": "discrimination",
+   "card_id": "eovbORF2",
+   "level": null,
+   "variant": 0,
+   "rotated_at": null,
+   "variants": [
+    "¿**estipular** o **disponer**? *(conjuga)*\n\n1. El contrato ____ una penalización por retraso.\n2. El hotel ____ de aparcamiento.\n---\n1. El contrato **estipula** una penalización por retraso.\n2. El hotel **dispone** de aparcamiento.\n\n**estipular** = fijar una condición *por escrito, en un acuerdo* · **disponer** = *ordenar* (una autoridad); **disponer de** = tener disponible.\n---\nThe contract stipulates a late penalty. / The hotel has parking.",
+    "¿**estipular** o **disponer**? *(conjuga)*\n\n1. El juez ____ el ingreso en prisión del acusado.\n2. No cumplieron el plazo ____ en el acuerdo.\n---\n1. El juez **dispuso** el ingreso en prisión del acusado.\n2. No cumplieron el plazo **estipulado** en el acuerdo.\n\n**estipular** = fijar una condición *por escrito, en un acuerdo* · **disponer** = *ordenar* (una autoridad); **disponer de** = tener disponible.\n---\nThe judge ordered the defendant to be jailed. / They didn't meet the deadline stipulated in the agreement.",
+    "¿**estipular** o **disponer**? *(conjuga)*\n\n1. Las partes ____ un precio fijo de 5.000 €.\n2. ¿____ de unos minutos para hablar?\n---\n1. Las partes **estipularon** un precio fijo de 5.000 €.\n2. ¿**Dispones** de unos minutos para hablar?\n\n**estipular** = fijar una condición *por escrito, en un acuerdo* · **disponer** = *ordenar* (una autoridad); **disponer de** = tener disponible.\n---\nThe parties stipulated a fixed price of €5,000. / Do you have a few minutes to talk?"
+   ]
+  }
+ ],
+ "archive": [
+  "2w1HByVb",
+  "OTlIMSBv",
+  "UvuMeOse",
+  "xHHp3RB2",
+  "gOtsr31m",
+  "imri4IqV",
+  "Jli8remR",
+  "cvmMwnD4",
+  "9amUqniJ",
+  "H87mFwgq"
+ ]
+}
