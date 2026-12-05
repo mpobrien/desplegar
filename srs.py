@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""forja: vocab list -> reviewed card content -> Mochi.
+"""desplegar: vocab list -> reviewed card content -> Mochi.
 
   python3 srs.py init LANG --name Italian [--native English] [--deck "italiano"]
                                               create langs/LANG.json (labels translated by Claude)

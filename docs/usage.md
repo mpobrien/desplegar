@@ -1,4 +1,4 @@
-# forja: full usage reference
+# desplegar: full usage reference
 
 Turns a plain vocabulary list into Mochi cards that train both **recall** and **production**,
 for any language.
@@ -21,7 +21,7 @@ Choose per batch with `--cards read,prod` (default), `--cards prod` (words you a
 ## Everyday use (Spanish)
 
 ```sh
-cd ~/projects/forja
+cd ~/projects/desplegar
 # 1. write a list: one item per line, optional sense after "|"
 #      banco | bench
 #      echar en cara

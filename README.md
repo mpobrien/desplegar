@@ -1,8 +1,8 @@
-# forja
+# desplegar
 
-*forja* (Spanish): forge. You forge vocabulary into words you actually **use**.
+*desplegar* (Spanish): to unfold, to deploy. You take vocabulary you already recognise and put it to **use**.
 
-forja turns vocabulary lists into [Mochi](https://mochi.cards) flashcards. Claude writes the card content. It works for any language and is currently set up for Spanish at C1.
+desplegar turns vocabulary lists into [Mochi](https://mochi.cards) flashcards. Claude writes the card content. It works for any language and is currently set up for Spanish at C1.
 
 ## Why it works this way
 
