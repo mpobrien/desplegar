@@ -71,3 +71,16 @@ Anything still failing is listed at the top of the preview and is not pushed.
 - `data/<code>/registry.json`: every word that already has cards (Spanish is seeded with 3,049 from the earlier conversion)
 - `data/<code>/batches/`: one JSON + one Markdown preview per list
 - `legacy/`: the one-off 2026-12 conversion scripts and data
+
+## Refreshing memorized cards
+
+```sh
+python3 srs.py refresh es [--min-interval 21] [--all] [--decks "A,B"] [--limit N]
+python3 srs.py refresh data/es/refresh/<date>.json      # resume / retry failures
+python3 srs.py refresh-push data/es/refresh/<date>.json [--limit N] [--dry-run]
+```
+
+Selects reading, cloze and productive cards whose last review gave an interval of at least `--min-interval` days
+(`--all`: any reviewed card), skipping decks in `exclude_decks` and cards already refreshed but not reviewed since.
+Claude writes one new sentence per card in the same sense, avoiding the settings of every earlier sentence
+(kept in `data/<lang>/refresh_log.json`). Discrimination cards are left alone. Template cards get their fields updated too.

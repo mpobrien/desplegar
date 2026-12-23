@@ -14,12 +14,17 @@
   python3 srs.py known LANG FILE              add words you already have cards for to the registry
   python3 srs.py sync LANG [--decks "A,B"]    add headwords found on existing Mochi cards to the registry
   python3 srs.py status LANG                  list batches and their progress
+  python3 srs.py refresh LANG [--min-interval 21] [--all] [--decks "A,B"] [--limit N]
+                                              new sentences for cards you've probably memorized -> data/LANG/refresh/D.json + D.md
+  python3 srs.py refresh REFRESH.json         resume: regenerate whatever failed
+  python3 srs.py refresh-push REFRESH.json [--limit N] [--dry-run]
+                                              update those cards in Mochi (review history kept; resumable)
 
 List format: one item per line; optional sense note after "|" (e.g. "banco | bench"); "#" starts a comment.
 """
 import argparse, concurrent.futures as cf, datetime, json, os, re, sys, threading
 
-from srs import cards, config, llm
+from srs import cards, config, llm, refresh
 
 lock = threading.Lock()
 
@@ -295,6 +300,150 @@ def cmd_status(a):
               + f"  | pushed {pushed}/{c.get('ok', 0)}")
 
 
+# ---- refresh ------------------------------------------------------------------------------
+def refresh_log_path(code):
+    return os.path.join(config.data_dir(code), "refresh_log.json")
+
+
+def refresh_chunk(chunk, cfg):
+    sysp = refresh.system_prompt(cfg)
+    try:
+        out = llm.generate(sysp, refresh.user_prompt(chunk), refresh.SCHEMA, cfg["backend"], cfg["model"])["items"]
+    except (llm.LLMError, KeyError, json.JSONDecodeError) as e:
+        for j in chunk:
+            j.update(status="error", errors=[f"generation failed: {e}"])
+        return
+    by_id = {o.get("id"): o for o in out}
+    for j in chunk:
+        o = by_id.get(j["id"])
+        if o is None:
+            j.update(status="error", errors=["missing from Claude's answer"]); continue
+        errs = refresh.problems(j, o)
+        if errs:
+            try:
+                fixed = llm.generate(sysp, refresh.fix_prompt(j, o, errs), refresh.SCHEMA, cfg["backend"], cfg["model"])["items"]
+                if fixed and not refresh.problems(j, fixed[0]):
+                    o, errs = fixed[0], []
+            except (llm.LLMError, KeyError, json.JSONDecodeError):
+                pass
+        j.update(status="error" if errs else "ok", new=o, errors=errs)
+
+
+def refresh_preview(path, r, cfg):
+    out = [f"# {os.path.basename(path)[:-5]}", "", f"{sum(j['status'] == 'ok' for j in r['jobs'])} card(s) ready", ""]
+    bad = [j for j in r["jobs"] if j["status"] == "error"]
+    if bad:
+        out += ["## Not included", ""] + [f"- {j['id']}: {'; '.join(j['errors'])}" for j in bad] + [""]
+    for j in r["jobs"]:
+        if j["status"] != "ok":
+            continue
+        p, n = j["parsed"], j["new"]
+        out += [f"### {j['deck']} · {p['kind']} · interval {j.get('interval')}d · `{j['id']}`", "",
+                f"- old: {p['sentence']}", f"- new: {n['sentence']}"]
+        if n.get("situation"):
+            out.append(f"- situation: {n['situation']}" + (f"  → **{n['answer']}**" if n.get("answer") else ""))
+        if n.get("translation"):
+            out.append(f"- {n['translation']}")
+        out.append("")
+    with open(path[:-5] + ".md", "w") as f:
+        f.write("\n".join(out))
+
+
+def run_refresh(path, r, cfg):
+    todo = [j for j in r["jobs"] if j["status"] in ("pending", "error")]
+    if todo:
+        size, workers = cfg["batch_size"], cfg["workers"]
+        chunks = [todo[i:i + size] for i in range(0, len(todo), size)]
+        print(f"writing new sentences for {len(todo)} card(s) in {len(chunks)} request(s) via {llm.pick_backend(cfg['backend'])}...")
+        done = 0
+        with cf.ThreadPoolExecutor(max_workers=workers) as ex:
+            for fut in cf.as_completed([ex.submit(refresh_chunk, c, cfg) for c in chunks]):
+                fut.result(); done += 1
+                with lock:
+                    config.write_json(path, r)
+                print(f"  {done}/{len(chunks)} requests done")
+    refresh_preview(path, r, cfg)
+    c = {}
+    for j in r["jobs"]:
+        c[j["status"]] = c.get(j["status"], 0) + 1
+    print(", ".join(f"{v} {k}" for k, v in sorted(c.items())) + f"\nreview: {path[:-5]}.md")
+
+
+def cmd_refresh(a):
+    from srs import mochi
+    if a.target.endswith(".json"):
+        r = json.load(open(a.target)); cfg = config.load(r["lang"])
+        return run_refresh(a.target, r, cfg)
+    cfg = config.load(a.target)
+    log = json.load(open(refresh_log_path(a.target))) if os.path.exists(refresh_log_path(a.target)) else {}
+    want = [s.strip() for s in (a.decks or "").split(",") if s.strip()]
+    excl = cfg.get("exclude_decks", [])
+    decks = [d for d in mochi.live_decks()
+             if (d["name"] in want if want else not any(d["name"].startswith(x) for x in excl))]
+    print(f"reading {len(decks)} deck(s)...")
+    jobs, skipped, unread = [], {"format": 0, "young": 0, "unreviewed": 0, "since": 0}, None
+    for d in decks:
+        for c in mochi.paged("cards", {"deck-id": d["id"], "limit": 100}):
+            if c.get("archived?") or c.get("trashed?"):
+                continue
+            p = refresh.parse(c, cfg)
+            if not p:
+                skipped["format"] += 1; continue
+            last, iv = refresh.last_interval(c)
+            if last is None:
+                skipped["unreviewed"] += 1; continue
+            if iv is None and unread is None:
+                unread = (c.get("reviews") or [{}])[-1]
+            if not a.all and (iv is None or iv < a.min_interval):
+                skipped["young"] += 1; continue
+            prev = log.get(c["id"], {})
+            done_at = refresh.when(prev.get("refreshed"))
+            if done_at and last <= done_at:
+                skipped["since"] += 1; continue
+            jobs.append(dict(id=c["id"], deck=d["name"], parsed=p, interval=iv, fields=c.get("fields"),
+                             template_id=c.get("template-id"), previous=prev.get("sentences", []), status="pending"))
+    if unread is not None:
+        print(f"note: couldn't read an interval from review data like {unread}")
+    jobs.sort(key=lambda j: -(j["interval"] or 0))
+    if a.limit:
+        jobs = jobs[:a.limit]
+    print(f"{len(jobs)} card(s) to refresh; skipped: {skipped['young']} below {a.min_interval}d, "
+          f"{skipped['since']} already refreshed and not reviewed since, {skipped['unreviewed']} never reviewed, "
+          f"{skipped['format']} other formats")
+    if not jobs:
+        return
+    d = os.path.join(config.data_dir(a.target), "refresh"); os.makedirs(d, exist_ok=True)
+    path = os.path.join(d, datetime.datetime.now().strftime("%Y-%m-%d-%H%M") + ".json")
+    r = {"lang": a.target, "created": datetime.date.today().isoformat(), "jobs": jobs}
+    config.write_json(path, r)
+    run_refresh(path, r, cfg)
+
+
+def cmd_refresh_push(a):
+    from srs import mochi
+    r = json.load(open(a.batch)); cfg = config.load(r["lang"])
+    todo = [j for j in r["jobs"] if j["status"] == "ok" and not j.get("pushed")]
+    if a.limit:
+        todo = todo[:a.limit]
+    print(f"{len(todo)} card(s) to update")
+    if a.dry_run:
+        for j in todo[:3]:
+            print(f"\n--- {j['id']} ---\n{refresh.render(j, j['new'], cfg)['content']}")
+        return
+    lp = refresh_log_path(r["lang"])
+    log = json.load(open(lp)) if os.path.exists(lp) else {}
+    for n, j in enumerate(todo, 1):
+        mochi.req("POST", f"cards/{j['id']}", refresh.render(j, j["new"], cfg))
+        e = log.setdefault(j["id"], {"sentences": []})
+        e["sentences"].append(j["parsed"]["sentence"])
+        e["refreshed"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
+        j["pushed"] = True
+        config.write_json(a.batch, r); config.write_json(lp, log)
+        if n % 25 == 0:
+            print(f"  {n}/{len(todo)}")
+    print("done")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = ap.add_subparsers(dest="cmd", required=True)
@@ -312,6 +461,11 @@ def main():
     p = sp.add_parser("known"); p.add_argument("lang"); p.add_argument("file"); p.set_defaults(f=cmd_known)
     p = sp.add_parser("sync"); p.add_argument("lang"); p.add_argument("--decks"); p.set_defaults(f=cmd_sync)
     p = sp.add_parser("status"); p.add_argument("lang"); p.set_defaults(f=cmd_status)
+    p = sp.add_parser("refresh"); p.add_argument("target", help="LANG, or an existing REFRESH.json to resume")
+    p.add_argument("--min-interval", type=int, default=21); p.add_argument("--all", action="store_true")
+    p.add_argument("--decks"); p.add_argument("--limit", type=int); p.set_defaults(f=cmd_refresh)
+    p = sp.add_parser("refresh-push"); p.add_argument("batch"); p.add_argument("--limit", type=int)
+    p.add_argument("--dry-run", action="store_true"); p.set_defaults(f=cmd_refresh_push)
     a = ap.parse_args()
     a.f(a)
 

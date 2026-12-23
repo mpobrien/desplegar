@@ -14,7 +14,7 @@ Words you only need to recognize get just the read card. Mochi handles schedulin
 ## Rationale
 
 - The main card is productive because practice transfers mostly to the same kind of retrieval (Yanagisawa 2016; Nakata 2016).
-- Fronts are sentences rather than bare words, and contexts rotate on mature cards, so you learn the word, not the prompt.
+- Fronts are sentences rather than bare words, and mature cards get new sentences, so you learn the word, not the prompt.
 - Constructions and contrast lines are included because those are the usual source of errors in production.
 - Card performance doesn't show whether you can use a word. Production sprints (below) check that separately.
 
@@ -32,11 +32,14 @@ python3 srs.py push <batch>.json             # create the cards in Mochi
 
 `--cards prod` creates only productive cards.
 
-Weekly, rotate contexts on cards with an interval of 21 days or more:
+Weekly, give memorized cards a new sentence (same word, same sense, unfamiliar context):
 
 ```sh
-python3 legacy/mochi_tool.py rotate legacy/prod.json
+python3 srs.py refresh es                    # cards with an interval of 21+ days → data/es/refresh/<date>.md preview
+python3 srs.py refresh-push data/es/refresh/<date>.json
 ```
+
+Only the sentence, its translation and (on productive cards) the situation change; review history is kept. A card isn't refreshed again until you've reviewed the new sentence. `--min-interval N`, `--all`, `--decks "A,B"` and `--limit N` adjust the selection.
 
 Every week or two, run a production sprint:
 1. Ask Claude for a sprint on recent words.
